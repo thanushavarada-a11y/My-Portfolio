@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanusha Varada- Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="hero">
+        <div class="container header-content">
+            <h1>Hi, I’m Thanusha</h1>
+            <h2>Aspiring AI Engineer & Web Developer</h2>
+            <a href="#projects" class="btn gradient-btn">View My Work</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container box-container">
+            <h3>About Me</h3>
+            <p>I am a 2nd year B.Tech IT student passionate about web development, and AI. 
+                I love building interactive applications and learning new technologies.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h3>Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-item">HTML & CSS</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">Java</div>
+                <div class="skill-item">Python</div>
+                <div class="skill-item">React.js</div>
+                <div class="skill-item">MySQL</div>
+                <div class="skill-item">Git & GitHub</div> 
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h3>Projects</h3>
+            <div class="project-card">
+                <h4>Weather Application</h4>
+                <p>Real-time weather app using API, shows temperature, humidity and handles invalid city errors.</p>
+                <button class="btn gradient-btn small-btn">View Details</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h3>Contact Me</h3>
+        <form class="contact-form" id="contactForm">
+            <input type="hidden" name="access_key" value="ba48220a-c259-4f17-a185-28e3d9b48c6c">
+
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Name" required>
+            </div>
+             <div class="form-group">
+                <input type="email" name="email" placeholder="Email" required>
+            </div>
+            <div class="form-group full-width">
+                <textarea name="message" placeholder="Message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn gradient-btn full-width">Send Message</button>
+            
+            <div id="result" style="margin-top: 15px; text-align: center;"></div>
+        </form>
+        <p class="email-link">Email: thanushavarada@gmail.com</p>
+      </div>
+    </section>
+
+    <footer>
+        <p>Thank You</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
